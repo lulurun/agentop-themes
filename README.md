@@ -6,6 +6,9 @@ Download a JSON file from the collection and import it into [agentop](https://gi
 | --- | --- | --- | --- |
 | [Aurora Inspired](themes/aurora/) | [Light](themes/aurora/screenshots/desktop-light-workspace.png) · [Dark](themes/aurora/screenshots/desktop-dark-workspace.png) | [JSON](https://raw.githubusercontent.com/lulurun/agentop-themes/main/themes/aurora/aurora-inspired.json) | Schema 1 · Any viewer with theme import |
 | [Aurora Inspired Effects](themes/aurora/EFFECTS.md) | [Light](themes/aurora/screenshots/effects-desktop-light-workspace.png) · [Dark](themes/aurora/screenshots/effects-desktop-dark-workspace.png) | [JSON](https://raw.githubusercontent.com/lulurun/agentop-themes/main/themes/aurora/aurora-inspired-effects.json) | Schema 2 · Requires [7004029](https://github.com/lulurun/agentop/commit/7004029) or later |
+| [Foundry](themes/foundry/) | — | [JSON](https://raw.githubusercontent.com/lulurun/agentop-themes/main/themes/foundry/foundry.json) | Schema 1 · Requires [2ff606b](https://github.com/lulurun/agentop/commit/2ff606b) or later |
+| [Foundry Glass Docked](themes/foundry/) | — | [JSON](https://raw.githubusercontent.com/lulurun/agentop-themes/main/themes/foundry/foundry-glass-docked.json) | Schema 4 · Requires agentop [v5.1.0](https://github.com/lulurun/agentop/releases/tag/v5.1.0) or later |
+| [Foundry Glass](themes/foundry/) | — | [JSON](https://raw.githubusercontent.com/lulurun/agentop-themes/main/themes/foundry/foundry-glass.json) | Schema 5 · Requires agentop [v5.1.0](https://github.com/lulurun/agentop/releases/tag/v5.1.0) or later |
 
 ## Install a theme
 
@@ -13,7 +16,7 @@ Download a JSON file from the collection and import it into [agentop](https://gi
 2. In agentop, open **Settings → Import theme…**, select the file and press **Confirm** within 15 seconds.
 3. Switch between installed themes under **Theme**. Choose light, dark or device settings under **Appearance**.
 
-You can install both Aurora editions side by side. Themes are saved in the current browser for the current viewer address. To update one, import the newer file with the same ID and choose **Apply and review**, then **Confirm**.
+You can install both Aurora editions, and all three Foundry editions, side by side. Themes are saved in the current browser for the current viewer address. To update one, import the newer file with the same ID and choose **Apply and review**, then **Confirm**.
 
 [![Aurora Inspired Effects in dark mode](themes/aurora/screenshots/effects-desktop-dark-settings-glow.png)](themes/aurora/)
 
