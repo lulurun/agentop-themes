@@ -2,7 +2,7 @@
 """Regenerate aurora-inspired-effects.json from aurora-inspired.json.
 
 Needs numpy and Pillow. The backdrop is drawn here; no reference artwork is used.
-Run from the repository root: python3 tools/build_effects_theme.py
+Run from the repository root: python3 themes/aurora/tools/build_effects_theme.py
 """
 import base64, io, json
 from pathlib import Path
